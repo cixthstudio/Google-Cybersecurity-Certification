@@ -106,7 +106,7 @@ Google's cybersecurity certification program, hosted on Coursera.
          6. Portfolio Activity Exemplar: Draft a Professional Statement
 
          **Review: Cybersecurity Tools and Programming Languages**
-         1. Coach Dialogue: Explore entry-level Security Analyst Responsibilities (*D*) (***)
+         1. Coach Dialogue: Explore Entry-level Security Analyst Responsibilities (*D*) (***)
          2. Wrap-up
          3. Glossary Terms for Module 4
          4. Module 4 Challenge (*GA*)
@@ -227,7 +227,7 @@ Google's cybersecurity certification program, hosted on Coursera.
           2. E: The Importance of Diversity of Perspective on a Security Team (*)
           3. Playbooks, SIEM Tools, and SOAR Tools
           4. Practice: Respond to a SIEM Alert (*UP*)
-          5. Test Your knowledge: Use a Playbook to Respond to an Incident (*PA*)
+          5. Test Your Knowledge: Use a Playbook to Respond to an Incident (*PA*)
 
           **Review: Use Playbooks to Respond to Incidents**
           1. Wrap-up
@@ -242,3 +242,145 @@ Google's cybersecurity certification program, hosted on Coursera.
 
 **COURSE 3**
 **Connect and Protect: Networks and Network Security**
+
+     **Module 1**
+     **Network Architecture**
+
+          **Get Started with the Course**
+          1. Introduction to Course 3
+          2. Course 3 Overview
+          3. Helpful Resources and Tips
+
+          **Introduction to Networks**
+          1. Welcome to Module 1
+          2. Chris: My path to Cybersecurity (*)
+          3. What are Networks?
+          4. Tina: Working in Network Security (*)
+          5. Emmanuel: Useful Skills for Network Security (*)
+          6. Network Tools
+          7. Network Components, Devices, and Diagrams
+          8. Practice: Design a Local Area Network (*UP*)
+          9. Cloud Networks
+          10. Cloud Computing and Software-defined Networks
+          11. Identify: Functions of Network Tools (*UP*)
+          12. Test your knowledge: Introduction to Networks (*PA*)
+
+          **Network Communication**
+          1. Introduction to Network Communication
+          2. The TCP/IP Model
+          3. The Four Layers of the TCP/IP Model
+          4. Learn More About the TCP/IP Model (***)
+          5. The OSI Model (***)
+          6. Test Your Knowledge: Network Communication (*PA*)
+
+          **Local and Wide Network Communication**
+          1. IP Addresses and Network Communication
+          2. Components of Network Layer Communication
+          3. Test Your Knowledge: Local and Wide Network Communication (*PA*)
+
+          **Review: Network Architecture**
+          1. Wrap-up
+          2. Glossary Terms from Module 1
+          3. Module 1 Challenge (*GA*)
+
+     **Module 2**
+     **Network Operations**
+
+          **Introduction to Network Protocols**
+          1. Welcome to Module 2
+          2. Network Protocols
+          3. Common Network Protocols (***)
+          4. Additional Network Protocols
+          5. Antara: Working in Network Security (*)
+          6. Wireless Protocols
+          7. The Evolution of Wireless Security Protocols (***)
+          8. Test Your Knowledge: Recognise Different Network Protocols (*PA*)
+
+          **System Identification**
+          1. Firewalls and Network Security Measures
+          2. Virtual Private Networks (VPNs)
+          3. Security Zones
+          4. Subnetting and CIDR
+          5. Proxy Servers
+          6. Virtual Networks and Privacy
+          7. VPN Protocols: WireGuard and IPSec
+          8. Test Your Knowledge: System Identification (*PA*)
+
+          **Review: Network Operations**
+          1. Wrap-up
+          2. Glossary Terms from Module 2
+          3. Module 2 Challenge (*GA*)
+
+     **Module 3**
+     **Secure Against Network Intrusion**
+
+          **Introduction to Network Intrusion Tactics**
+          1. Welcome to Module 3
+          2. The case for Securing Networks
+          3. How Intrusions Compromise Your Systems
+          4. Matt: A Professional on Dealing with Attacks (*)
+
+          **Secure Networks Against Denial of Service (DoS) Attacks**
+          1. Denial of Service (DoS) Attacks
+          2. Read tcpdump Logs
+          3. Real-life DDoS Attack
+          4. Activity: Analyse Network Layer Communication (*PA*)
+          5. Activity Exemplar: Analyse Network Layer Communication
+          6. Test Your Knowledge: Secure Networks Against Denial of Service (DoS) Attacks (*PA*)
+
+          **Network Attack Tactics and Defense**
+          1. Malicious Packet Sniffing
+          2. IP Spoofing
+          3. Overview of Interception Tactics
+          4. Identify: Network Attacks (*UP*)
+          5. Activity: Analyse Network Attacks (*PA*)
+          6. Activity Exemplar: Analyse Network Attacks
+          7. Test Your Knowledge: Network Interception Attack Tactics (*PA*)
+
+          **Review: Secure Against Network Intrusion**
+          1. Wrap-up
+          2. Glossary Terms from Module 3
+          3. Module 3 Challenge (*GA*)
+
+     **Module 4**
+     **Security Hardening**
+
+          **Introduction to Security Hardening**
+          1. Welcome to Module 4
+          2. Security Hardening
+
+          **OS Hardening**
+          1. OS Hardening Practices
+          2. Brute-force Attacks and OS Hardening (***)
+          3. Activity: Apply OS Hardening Techniques (*PA*)
+          4. Activity Exemplar: Apply OS Hardening Techniques
+          5. Test Your Knowledge: OS Hardening (*PA*)
+
+          **Network Hardening**
+          1. Network Hardening Practices
+          2. Network Security Applications (***)
+          3. Activity: Analysis of Network Hardening (*PA*)
+          4. Activity Exemplar: Analysis of Network Hardening
+          5. Test your knowledge: Network Hardening (*PA*)
+
+          **Cloud Hardening**
+          1. Network Security in the Cloud
+          2. Kelsey: Cloud Security Explained (*)
+          3. Secure the Cloud (***)
+          4. Cryptography and Cloud Security
+          5. Test Your Knowledge: Cloud Hardening
+
+          **Review: Security Hardening**
+          1. Coach Dialogue: Reinforce System Hardening and Vulnerability Defence (*D*) (***)
+          2. Wrap-up
+          3. Glossary Terms from Module 4
+          4. Module 4 Challenge (*GA*)
+          5. Portfolio Activity: Use the NIST Cybersecurity Framework to Respond to a Security Incident (*GA*)
+          6. Portfolio Activity Exemplar: Use the NIST Cybersecurity Framework to Respond to a Security Incident
+
+          **Congratulations on Completing Course 3!**
+          1. Reflect and Connect with Peers
+          2. Course Wrap-up
+          3. Course 2 Glossary
+          4. Get Started on the Next Course
+
